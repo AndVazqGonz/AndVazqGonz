@@ -1,61 +1,58 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="https://use.typekit.net/hii8kjk.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> | GirlOctoX</title>
-
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="./css/style.css">
-
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GirlOctoX∞9 | Entre galaxias</title>
+<link rel="stylesheet" href="https://use.typekit.net/hii8kjk.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <header>
-     <a id="cp-link" class="logo-main" target="blank" href="./" target="_blank">
-        <img src="./img/iconos-pagina-web-main.svg" alt="GirlOctoX" class="logo-pic">
-     </a>
-     <button id="toggle-theme-btn" class="theme-btn">
-        <img src="./img/iconos-pagina-web-dark-mode.svg" alt="Dark Mode" class="theme-icon">
-     </button> 
-   </header>
-
-   <main>
-    <header>
-        <section>
-    <h1>GirlOctoX∞9</h1>
-    </header>
-    <p></p>
-    <h2> Inspirada entre videojuegos y lore.</h2>
-    </p>
-<p>Como un bosque en calma, <b>mi serenidad no es distancia sino enfoque.</b> <i>Entre la compañía de mis peluches, el ritual del matcha y la cultura japonesa</i>, <b>avanzo a mi propio ritmo.</b> <i> Si no te escucho, no es ignorancia</i>, sino que estoy visitando miles de mundos.</i></p>
-<img src="./img/profile_pic.jpg" alt="GirlOctoX" class="profile-picture">
+<header class="site-header">
+ <a id="cp-link" class="logo-main" href="./" aria-label="GirlOctoX inicio"><img src="./img/iconos-pagina-web-main.svg" alt="GirlOctoX" class="logo-pic"></a>
+ <button id="toggle-theme-btn" class="theme-btn" aria-label="Cambiar tema" title="Cambiar tema"><i class="fa-solid fa-moon"></i></button>
+</header>
+<main>
+<section class="hero">
+ <div class="eyebrow"><span class="pulse"></span> TRANSMISIÓN DESDE OTRO UNIVERSO</div>
+ <h1>GirlOctoX<span>∞9</span></h1>
+ <h2>Inspirada entre videojuegos y lore.</h2>
+ <p>Como un bosque en calma, <b>mi serenidad no es distancia sino enfoque.</b> <i>Entre la compañía de mis peluches, el ritual del matcha y la cultura japonesa</i>, <b>avanzo a mi propio ritmo.</b> <i>Si no te escucho, no es ignorancia</i>, sino que estoy visitando miles de mundos.</p>
+ <img src="./img/profile_pic.jpg" alt="GirlOctoX" class="profile-picture">
 </section>
 
-   <footer>
-    <menu id="contact-menu">
-        <a class="social-link" target="_blank" title="GirlOctoX on Instagram" href="https://instagram.com/girloctox"> 
-            Instragram: @girloctox <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a class="social-link" target="blank" href="mailto:andy.vaz.ofi@gmail.com" target="_blank"> 
-            Email: andy.vaz.ofi@gmail.com <i class="fa-solid fa-envelope"></i> </a>
-        <a  class="social-link"target="blank" href="https://github.com/AndVazqGonz" target="_blank">
-           GitHub: @AndVazqGonz <i class="fa-brands fa-github"></i></a>
-           <a id="pinterest-link" class="social-link" target="_blank" href="https://pin.it/3hdrZkeiq">
-            Pinterest: @girloctox <i class="fa-brands fa-pinterest"></i>
-           </a>
-           <a class="social-link" target="_blank" href="https://www.tiktok.com/@girloctox8954?_r=1&_t=ZS-9AtSA5uwypx">
-            TikTok: @girloctox8954 <i class="fa-brands fa-tiktok"></i>
-        </a>
-     </menu>
-   </footer>
-   
-   <script src="./js/script.js"></script>
-   <script src="./js/galaxy.js"></script>
-</body>
+
+<section class="universe" aria-labelledby="universe-title">
+ <div class="section-kicker">EXPLORA • INTERACTÚA • DESCUBRE</div>
+ <h2 id="universe-title">Mi pequeño universo</h2>
+ <p class="section-intro">Mueve el cursor por la galaxia, toca las estrellas y encuentra una constelación.</p>
+ <div class="cosmos-frame">
+   <canvas id="galaxy-canvas" aria-label="Galaxia interactiva. Mueve el cursor para atraer las estrellas." role="img"></canvas>
+   <div class="cosmos-hud"><span><i class="fa-solid fa-star"></i> <span id="star-count">0</span> estrellas</span><span id="cosmos-status">Sistema estable ✦</span></div>
+   <button id="galaxy-reset" class="cosmos-button"><i class="fa-solid fa-wand-magic-sparkles"></i> Reiniciar galaxia</button>
+ </div>
+ <div class="fact-card"><span class="fact-icon">✧</span><div><strong id="fact-title">Dato cósmico</strong><p id="cosmic-fact">La luz de algunas estrellas tarda miles de años en llegar hasta nosotros. Mirar el cielo es mirar al pasado.</p></div><button id="new-fact" class="fact-button" aria-label="Mostrar otro dato">↻</button></div>
+</section>
 
 
-</html>
+<footer class="contacts">
+ <div class="section-kicker">SEÑALES DE VIDA</div><h2>Encuéntrame en la órbita</h2>
+ <p class="section-intro">Mis portales de contacto, todos en un mismo lugar.</p>
+ <menu id="contact-menu">
+   <a class="social-link" target="_blank" rel="noopener noreferrer" title="GirlOctoX en Instagram" href="https://instagram.com/girloctox">Instagram: @girloctox <i class="fa-brands fa-instagram"></i></a>
+   <a class="social-link" href="mailto:andy.vaz.ofi@gmail.com">Email: andy.vaz.ofi@gmail.com <i class="fa-solid fa-envelope"></i></a>
+   <a class="social-link" target="_blank" rel="noopener noreferrer" href="https://github.com/AndVazqGonz">GitHub: @AndVazqGonz <i class="fa-brands fa-github"></i></a>
+   <a id="pinterest-link" class="social-link" target="_blank" rel="noopener noreferrer" href="https://pin.it/3hdrZkeiq">Pinterest: @girloctox <i class="fa-brands fa-pinterest"></i></a>
+   <a class="social-link" target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@girloctox8954?_r=1&_t=ZS-9AtSA5uwypx">TikTok: @girloctox8954 <i class="fa-brands fa-tiktok"></i></a>
+ </menu>
+ <p class="signature">Hecho con curiosidad y polvo de estrellas ✦</p>
+</footer>
+</main>
+<script src="./js/script.js" defer></script>
+<script src="./js/galaxy.js" defer></script>
+</body></html>
+
+
+
+
